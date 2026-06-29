@@ -1,0 +1,106 @@
+canonical_identifier: bkk:krp/KR3ei052/v1
+canonical_location: https://kanripo.org/bkk/KR3ei052/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 錢氏秘傳產科方書名試驗錄
+  identifiers:
+    krp: KR3ei052
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei052.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei052_000.yaml, hash: 'sha256:70b9708ffc8935b50452694f49075f3de7056299aa956562f455a9a9fed166b7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei052_000.markers.yaml, hash: 'sha256:edad8bca6695b6ab20fa33f4357c00e3ffefc7563fa962f4892877c8e01f38a9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 307
+  label: 保養生胎論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d3.h1s1
+    span:
+    - body
+    - 307
+    - 747
+  label: 婦人勞傷偏郁憂思食積論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d4.h1s1
+    span:
+    - body
+    - 747
+    - 873
+  label: 男女尺脈盛弱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d5.h1s1
+    span:
+    - body
+    - 873
+    - 1212
+  label: 婦人受胎
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d6.h1s1
+    span:
+    - body
+    - 1212
+    - 1540
+  label: 婦人經水不調
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d7.h1s1
+    span:
+    - body
+    - 1540
+    - 1868
+  label: 血虛白帶
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d8.h1s1
+    span:
+    - body
+    - 1868
+    - 2256
+  label: 崩漏
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d9.h1s1
+    span:
+    - body
+    - 2256
+    - 5506
+  label: 安胎
+  type: section
+  level: 1
+hash: sha256:376a3529361638d4303a06c548f6585973af1b3ffbda588239ee94ad13bcb60a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

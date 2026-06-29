@@ -1,0 +1,103 @@
+canonical_identifier: bkk:krp/KR3ei052/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ei052/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 錢氏秘傳產科方書名試驗錄
+  identifiers:
+    krp: KR3ei052
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei052.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei052_000-jc.yaml, hash: 'sha256:c62266e6b73e940428313f24f57acd2391bcc68fad097bfb2da7efa92069d778'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei052_000-jc.markers.yaml, hash: 'sha256:a00e9beaa379357eab1566dbb65e13df0f8ffe118a3bcf144936816d51b2baf5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 307
+  label: 保養生胎論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d3.h1s1
+    span:
+    - body
+    - 307
+    - 747
+  label: 婦人勞傷偏郁憂思食積論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d4.h1s1
+    span:
+    - body
+    - 747
+    - 873
+  label: 男女尺脈盛弱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d5.h1s1
+    span:
+    - body
+    - 873
+    - 1212
+  label: 婦人受胎
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d6.h1s1
+    span:
+    - body
+    - 1212
+    - 1540
+  label: 婦人經水不調
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d7.h1s1
+    span:
+    - body
+    - 1540
+    - 1868
+  label: 血虛白帶
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d8.h1s1
+    span:
+    - body
+    - 1868
+    - 2256
+  label: 崩漏
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei052_jc_000-d9.h1s1
+    span:
+    - body
+    - 2256
+    - 5506
+  label: 安胎
+  type: section
+  level: 1
+hash: sha256:a94cda0c23d4114816069466a7afd7425e5d461de25833b7f9afc78113897bd8
