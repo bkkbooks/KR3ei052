@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei052/v1
 canonical_location: https://kanripo.org/bkk/KR3ei052/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 錢氏秘傳產科方書名試驗錄
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei052_000.yaml, hash: 'sha256:c62266e6b73e940428313f24f57acd2391bcc68fad097bfb2da7efa92069d778'}
+  - {seq: 0, filename: KR3ei052_000.yaml, hash: 'sha256:1fc6137867d7f7a149dbcccdd7d3b64ee8ef6e091c53a1f61e0bf46bf75e1d89'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei052_000.markers.yaml, hash: 'sha256:b6c9b597d6dd9f25e651ec856b0009c1632621ac39ec96f5054ce962b7fd8a95'}
+  - {seq: 0, role: markers, filename: assets/KR3ei052_000.markers.yaml, hash: 'sha256:25823aa557b27d6d2aa73914966cf06192be1cab6b31e9da734c9fed438826c8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -100,4 +100,7 @@ table_of_contents:
   label: 安胎
   type: section
   level: 1
-hash: sha256:685932c1938cd5c5324479277fa1935867c860f9b23cc3683478fc0571d176d2
+hash: sha256:6486658b1cc62fae85393151e9f896b3a2f7fe93b5d54df627b871a7917ab8b1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
