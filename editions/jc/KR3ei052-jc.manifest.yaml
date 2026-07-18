@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ei052_000-jc.yaml, hash: 'sha256:c62266e6b73e940428313f24f57acd2391bcc68fad097bfb2da7efa92069d778'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei052_000-jc.markers.yaml, hash: 'sha256:a00e9beaa379357eab1566dbb65e13df0f8ffe118a3bcf144936816d51b2baf5'}
+  - {seq: 0, role: markers, filename: assets/KR3ei052_000-jc.markers.yaml, hash: 'sha256:1fc2b6c3f5950674d33abc911002fcc9ae416e4d5626868252482a295cc5a12e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -100,4 +100,4 @@ table_of_contents:
   label: 安胎
   type: section
   level: 1
-hash: sha256:a94cda0c23d4114816069466a7afd7425e5d461de25833b7f9afc78113897bd8
+hash: sha256:a4ed205fb51e686e48e1b38df797a9e65dedc79e778ffc79153140de2c8e85c5
